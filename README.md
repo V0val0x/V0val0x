@@ -18,6 +18,13 @@ AI engineer — execution infrastructure for autonomous agents on Android.
 Fail-closed security (SHA-256 verified installers, loopback-only transports, RFC 6454 origin checks) · reproducible benchmarks on real hardware · 100% test coverage in CI across Windows, Linux and macOS.
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=V0val0x&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V0val0x&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
+  <a href="https://github.com/V0val0x/DroidPath/stargazers">
+    <img src="https://img.shields.io/github/stars/V0val0x/DroidPath?style=for-the-badge&label=DroidPath&logo=github" alt="DroidPath stars" />
+  </a>
+  <a href="https://github.com/V0val0x/AndOnMac/stargazers">
+    <img src="https://img.shields.io/github/stars/V0val0x/AndOnMac?style=for-the-badge&label=AndOnMac&logo=github" alt="AndOnMac stars" />
+  </a>
+  <a href="https://github.com/V0val0x?tab=followers">
+    <img src="https://img.shields.io/github/followers/V0val0x?style=for-the-badge&logo=github" alt="followers" />
+  </a>
 </p>
