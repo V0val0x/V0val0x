@@ -73,6 +73,11 @@ Rust · Kotlin · Swift · TypeScript · MCP · Android · macOS · LLM systems
 | **macOS** | SwiftUI · Metal · VideoToolbox · Apple Vision · SQLite FTS5 · screen mirroring · HEVC / H.264 |
 | **Backend / systems** | Tokio · async Rust · NDJSON · TCP · HTTP / SSE · SHA-256 · fail-closed validation · CI/CD |
 
+## Experience
+
+**JKU Racing Team (Formula Student)** · Vehicle Software Department  
+Built team-wide AI-agent tooling that auto-provisions MCP servers, skills and settings per branch, with codeowner-controlled repository defaults.
+
 ## Education
 
 **MSc Artificial Intelligence — [Johannes Kepler University Linz (JKU)](https://www.jku.at/en/), Linz, Austria**
