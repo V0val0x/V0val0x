@@ -1,5 +1,3 @@
-# Kirill Zaitcev
-
 **AI Engineer — reliable execution infrastructure for autonomous agents.**
 
 Rust · Kotlin · Swift · TypeScript · MCP · Android · macOS · LLM systems
