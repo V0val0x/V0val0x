@@ -1,87 +1,101 @@
-**AI Engineer — reliable execution infrastructure for autonomous agents.**
+<div align="center">
 
-Rust · Kotlin · Swift · TypeScript · MCP · Android · macOS · LLM systems
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-📍 Linz, Austria · MSc Artificial Intelligence @ JKU  
-🎯 Open to AI engineering, agent infrastructure, mobile/systems, and ML platform roles
+<br/>
 
-## What I build
+[![Website](https://img.shields.io/badge/DroidPath_Website-v0val0x.github.io-B6F36A?style=flat-square&labelColor=0B0D0F)](https://v0val0x.github.io/DroidPath/)
+[![PyPI](https://img.shields.io/pypi/v/droidpath?style=flat-square&label=PyPI%20droidpath&color=56D9E8&labelColor=0B0D0F)](https://pypi.org/project/droidpath/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kirill--zaitsev--ai-0A66C2?style=flat-square&logo=linkedin&labelColor=0B0D0F)](https://www.linkedin.com/in/kirill-zaitsev-ai/)
+[![Email](https://img.shields.io/badge/Email-zaitsevk22%40gmail.com-12161A?style=flat-square&labelColor=0B0D0F)](mailto:zaitsevk22@gmail.com)
+[![Location](https://img.shields.io/badge/Linz%2C_Austria-JKU_MSc_AI-12161A?style=flat-square&labelColor=0B0D0F)](https://www.jku.at/en/)
 
-- **Agent runtimes and tool infrastructure:** low-latency perception, persistent planning, MCP / OpenAI / Anthropic tool schemas, structured recovery telemetry, and human-in-the-loop safety.
-- **Android automation:** no-root Kotlin `UiAutomation`, accessibility / Shadow DOM streaming, ADB, symbolic routing, PII-safe persistent graphs, and reliable multi-step execution.
-- **Native macOS:** SwiftUI, Metal, VideoToolbox, Apple Vision, SQLite FTS5, HEVC / H.264, 120 Hz rendering, and local agent tools.
-- **Systems engineering:** Rust / Tokio, async transports, cross-platform releases, SHA-256 verified artifacts, fail-closed network checks, and regression testing.
+**AI Engineer** · Rust · Kotlin · Swift · Python · MCP · Android & macOS Runtime Systems  
+Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform** roles.
 
-## Selected work
+</div>
 
-### [DroidPath](https://github.com/V0val0x/DroidPath) — execution layer for LLM-controlled Android
+---
 
-**Stack:** Rust · Tokio · Kotlin · Android Framework / `UiAutomation` · Tauri v2 · MCP · OpenAI / Anthropic schemas  
-**Platforms:** Windows · Linux · macOS · Android
+## Flagship Systems
 
-[![CI](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/V0val0x/DroidPath)](https://github.com/V0val0x/DroidPath/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/V0val0x/DroidPath)](https://github.com/V0val0x/DroidPath/stargazers)
+### [DroidPath](https://github.com/V0val0x/DroidPath) — Sub-Millisecond Android Execution Layer for AI Agents
 
-- Streams live accessibility / Shadow DOM diffs and combines them with a persistent **A\* spatial graph**, bounded discovery, self-correction, and structured PII-redacted telemetry.
-- Reuses learned multi-screen routes to reduce **4–10 LLM calls per task to one**, with reproducible cold/warm benchmarks.
-- **Measured on a Google Pixel 10a, Android Settings, 54 nodes:** `0.32 ms` steady-state UI reads vs `2,423.9 ms` for `adb uiautomator dump` (**7,575× faster**). In the documented replay cost model, **$0.12 vs $23.02 per 1,000 tasks** versus pure-VLM loops.
-- Safety controls include on-device password masking, Luhn-validated card scrubbing, OTP redaction, `FLAG_SECURE` / biometric pause, hazardous-action confirmation, loopback-only transports, RFC 6454 origin checks, host validation, and SHA-256 verified installers.
+[![Release](https://img.shields.io/github/v/release/V0val0x/DroidPath?style=flat-square&color=brightgreen)](https://github.com/V0val0x/DroidPath/releases)
+[![PyPI](https://img.shields.io/pypi/v/droidpath?style=flat-square&color=brightgreen&label=PyPI)](https://pypi.org/project/droidpath/)
+[![CI](https://img.shields.io/github/actions/workflow/status/V0val0x/DroidPath/ci.yml?style=flat-square&label=CI)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/V0val0x/DroidPath/codeql.yml?style=flat-square&label=CodeQL)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
+[![Glama](https://glama.ai/mcp/servers/V0val0x/DroidPath/badges/score.svg)](https://glama.ai/mcp/servers/V0val0x/DroidPath)
+[![Stars](https://img.shields.io/github/stars/V0val0x/DroidPath?style=flat-square)](https://github.com/V0val0x/DroidPath/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
-[Benchmarks & methodology](https://github.com/V0val0x/DroidPath/blob/main/docs/benchmarks.md) · [Architecture](https://github.com/V0val0x/DroidPath#architecture) · [Security](https://github.com/V0val0x/DroidPath/blob/main/SECURITY.md) · [Releases](https://github.com/V0val0x/DroidPath/releases) · [Launch story](https://github.com/V0val0x/DroidPath/blob/main/docs/habr_article.md)
+**Stack:** `Rust` · `Tokio` · `Kotlin` · `JNI` · `UiAutomation` · `Python SDK` · `MCP` · `WebSocket Relay` · `Tauri v2`
 
-### [AndOnMac](https://github.com/V0val0x/AndOnMac) — native macOS agent console + Android mirroring
+- **Full-stack v2.5.0 execution layer:** pairs a headless Kotlin `UiAutomation` Shadow DOM daemon (`android-daemon.jar`), a native Rust core (`AStarPathfinder`, `SpatialGraphEngine`), a **Standalone Android Companion APK** (`127.0.0.1:27289` `AccessibilityService` + **on-device Rust A\* over JNI** in `crates/droidpath-android`), **9 MCP tools**, an official **Python SDK** (`pip install droidpath` with parameterized macros, SQLite `AgentMemory`, and CDP `BrowserSession`), an **Anthropic Computer-Use Adapter**, and a **self-hostable WebSocket Cloud Relay** (`droidpath-relay`) for devices behind NAT.
+- **Measured hardware performance (Google Pixel 10a, Android Settings, 54 nodes):** **`0.32 ms`** steady-state UI tree reads vs **`2,423.9 ms`** for `adb uiautomator dump` (**7,575× faster**), executing multi-screen flows in **1 LLM call instead of 4–10** (`$0.12 vs $23.02` per 1,000 tasks in the documented replay model).
+- **Reproducible 5-task Computer-Use benchmark (`compare_computer_use.py`):** **`28,254 → 11,037`** tokens (**`2.56×` fewer**), **`$0.10204 → $0.03911`** cost (**`2.61×` lower**), and **`0.045 ms`** added loopback relay latency at **`5/5 vs 5/5`** parity.
+- **Safety by construction:** on-device password masking (`***`), Luhn-validated `<CARD>` & `<OTP>` scrubbing, `FLAG_SECURE` / biometric pause, mandatory `requires_confirmation` gates, strict loopback listeners (`127.0.0.1`), RFC 6454 origin checks, and fail-closed SHA-256 verified installers.
 
-**Stack:** SwiftUI · Metal · VideoToolbox · HEVC / H.264 · Apple Vision · SQLite FTS5 · MCP · DroidPath  
-**Platforms:** macOS 14+ · Android
+[Website](https://v0val0x.github.io/DroidPath/) · [60s Launch Video](https://github.com/V0val0x/DroidPath/releases/download/v2.5.0/droidpath_stage1_master_60s.mp4) · [PyPI](https://pypi.org/project/droidpath/) · [Benchmarks](https://github.com/V0val0x/DroidPath/blob/main/docs/benchmarks.md) · [Cloud Relay](https://github.com/V0val0x/DroidPath/blob/main/docs/relay.md) · [Security](https://github.com/V0val0x/DroidPath/blob/main/SECURITY.md)
 
-[![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/V0val0x/AndOnMac)](https://github.com/V0val0x/AndOnMac/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
+---
 
-- Native **120 Hz ProMotion** mirroring with hardware decoding, Metal rendering, gestures, device frames, clipboard/file transfer, app windows, and adaptive streaming.
-- Built-in agent tools and a three-state agentic HUD; human confirmation, `FLAG_SECURE`, biometric handoff, PII-safe transport, and hazardous-action protections.
-- On-device **OCR** and searchable screen recall; persistent **A\*** routing; bit-exact `shadow_graph.json` interoperability with DroidPath.
-- Connectivity includes USB, Android Wireless Debugging / QR, Bonjour, hotspot, Bluetooth PAN, and automatic USB-to-Wi-Fi handoff.
+### [AndOnMac](https://github.com/V0val0x/AndOnMac) — Native macOS 120 Hz Agent Console & Android Mirroring
 
-[Feature guide & architecture](https://github.com/V0val0x/AndOnMac/blob/main/docs/FEATURES.md) · [Install](https://github.com/V0val0x/AndOnMac#installation) · [Releases](https://github.com/V0val0x/AndOnMac/releases) · [Security](https://github.com/V0val0x/AndOnMac/blob/main/SECURITY.md)
+[![Release](https://img.shields.io/github/v/release/V0val0x/AndOnMac?style=flat-square&color=brightgreen)](https://github.com/V0val0x/AndOnMac/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/V0val0x/AndOnMac/ci.yml?style=flat-square&label=CI)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
+[![Stars](https://img.shields.io/github/stars/V0val0x/AndOnMac?style=flat-square)](https://github.com/V0val0x/AndOnMac/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
 
-## Reusable open-source packages
+**Stack:** `SwiftUI` · `Metal` · `VideoToolbox` · `HEVC / H.264` · `Apple Vision` · `SQLite FTS5` · `MCP` · `Homebrew`
 
-- **[AndroidMCPKit](https://github.com/V0val0x/AndroidMCPKit)** — zero-dependency Swift MCP server + self-healing Visual-to-MCP macros for Android on macOS.
-- **[MetalScrcpyKit](https://github.com/V0val0x/MetalScrcpyKit)** — zero-copy 120 Hz H.264 / HEVC VideoToolbox decoding + Metal `CAMetalLayer` rendering for macOS.
-- **[VisionScreenRecallKit](https://github.com/V0val0x/VisionScreenRecallKit)** — on-device Apple Silicon OCR + SQLite FTS5 semantic screen memory for macOS.
-- **[ADBConnectKit](https://github.com/V0val0x/ADBConnectKit)** — zero-dependency Swift SDK for Android USB, Wi-Fi QR pairing, Bonjour, hotspot, and Bluetooth PAN on macOS.
+- Native macOS 14+ **120 Hz ProMotion** Android console with zero-copy hardware video decoding, Metal rendering, multi-touch gestures, clipboard/file sync, continuity features, and an adaptive streaming pipeline.
+- Built-in MCP tools and a three-state **Agentic HUD**, on-device Apple Silicon Vision **OCR + SQLite FTS5 Semantic Screen Recall**, and bit-exact `shadow_graph.json` interoperability with DroidPath.
+- Network resilience across USB, Wi-Fi QR pairing, Bonjour, Hotspot, and Bluetooth PAN with automatic USB-to-Wi-Fi handoff (`brew install --cask v0val0x/andonmac/andonmac`).
 
-## Engineering principles
+[Feature Guide](https://github.com/V0val0x/AndOnMac/blob/main/docs/FEATURES.md) · [Install](https://github.com/V0val0x/AndOnMac#installation) · [Releases](https://github.com/V0val0x/AndOnMac/releases) · [Security](https://github.com/V0val0x/AndOnMac/blob/main/SECURITY.md)
 
-- **Fail safe:** safe defaults, explicit human control, irreversible-action confirmation, `FLAG_SECURE`, PII minimization, and structured recovery instead of silent failure.
-- **Evidence over hype:** reproducible benchmarks on real hardware; publish hardware, workload, assumptions, warm/cold conditions, and methodology; regression-test behavior.
-- **Security by construction:** minimize transported data, loopback-only local listeners, validate origins/hosts, verify release artifacts, and keep secrets out of logs and persistence.
-- **Cross-platform quality:** test supported targets; CI for Windows / Linux / macOS; Rust `fmt` + Clippy; Kotlin, Swift, Node, Python, desktop, release, and security checks where applicable.
+---
 
-## Skills
+## Modular Swift & MCP Packages
 
-| Area | Technologies |
+| Package | Architecture & Scope |
 | --- | --- |
-| **Languages** | Rust · Kotlin · Swift · TypeScript · Python · C# · C++ |
-| **Agent systems** | MCP · LLM tool orchestration · OpenAI / Anthropic schemas · GUI agents · persistent graphs · A\* · failure recovery |
-| **Android** | `UiAutomation` · accessibility · Shadow DOM · ADB · `app_process` · no-root on-device daemons · Android Framework |
-| **macOS** | SwiftUI · Metal · VideoToolbox · Apple Vision · SQLite FTS5 · screen mirroring · HEVC / H.264 |
-| **Backend / systems** | Tokio · async Rust · NDJSON · TCP · HTTP / SSE · SHA-256 · fail-closed validation · CI/CD |
+| **[AndroidMCPKit](https://github.com/V0val0x/AndroidMCPKit)** | Zero-dependency Swift MCP server and self-healing Visual-to-MCP macro engine for Android automation on macOS. |
+| **[MetalScrcpyKit](https://github.com/V0val0x/MetalScrcpyKit)** | Zero-copy 120 Hz H.264 / HEVC `VideoToolbox` decoder and Metal `CAMetalLayer` renderer for macOS. |
+| **[VisionScreenRecallKit](https://github.com/V0val0x/VisionScreenRecallKit)** | On-device Apple Silicon Vision OCR + SQLite FTS5 semantic screen memory SDK for macOS. |
+| **[ADBConnectKit](https://github.com/V0val0x/ADBConnectKit)** | Zero-dependency Swift SDK for Android USB, Wi-Fi QR pairing, Bonjour, Hotspot, and Bluetooth PAN. |
 
-## Experience
+---
 
-**JKU Racing Team (Formula Student)** · Vehicle Software Department  
-Built team-wide AI-agent tooling that auto-provisions MCP servers, skills and settings per branch, with codeowner-controlled repository defaults.
+## Engineering Principles & Technical Stack
 
-## Education
+- **Fail-safe execution:** explicit confirmation on hazardous actions, `FLAG_SECURE` / biometric gating, PII scrubbing at the edge, and structured recovery telemetry instead of silent failures.
+- **Evidence over adjectives:** publish real hardware configurations, workloads, and reproducible scripts alongside every measurement.
+- **Cross-platform CI/CD:** tested Linux / macOS / Windows matrices, Rust `fmt` + Clippy (`-D warnings`), CodeQL security scanning, Kotlin DEX builds, Swift tests, Python `pytest`, and SHA-256 signed release artifacts.
 
-**MSc Artificial Intelligence — [Johannes Kepler University Linz (JKU)](https://www.jku.at/en/), Linz, Austria**
+| Domain | Technologies |
+| --- | --- |
+| **Languages** | `Rust` · `Kotlin` · `Swift` · `Python` · `TypeScript` · `C#` · `C++` |
+| **Agent Infrastructure** | `MCP` · `OpenAI / Anthropic Tool Schemas` · `Computer Use` · `A* Graph Routing` · `Portable Macros` · `Agent Memory` |
+| **Android Runtime** | `UiAutomation` · `AccessibilityService` · `JNI` · `Shadow DOM` · `app_process` · `ADB` · `WebSocket Relay` |
+| **macOS & Graphics** | `SwiftUI` · `Metal` · `VideoToolbox` · `Apple Vision OCR` · `SQLite FTS5` · `HEVC / H.264` |
+| **Systems & Tooling** | `Tokio` · `NDJSON` · `TCP / WSS` · `Tauri v2` · `SHA-256 Releases` · `Docker` · `GitHub Actions` |
+
+---
+
+## Experience & Education
+
+- **JKU Racing Team (Formula Student)** — *Vehicle Software Department*  
+  Built team-wide AI-agent tooling that auto-provisions MCP servers, skills, and repository configurations per branch under codeowner-governed defaults.
+- **MSc Artificial Intelligence** — [Johannes Kepler University Linz (JKU)](https://www.jku.at/en/), Linz, Austria
+
+---
 
 ## Contact
 
-Open to AI engineering roles, research collaborations, and agent-infrastructure work.
-
-📫 **Email:** [zaitsevk22@gmail.com](mailto:zaitsevk22@gmail.com) · **LinkedIn:** [kirill-zaitsev-ai](https://www.linkedin.com/in/kirill-zaitsev-ai/) · **GitHub:** [@V0val0x](https://github.com/V0val0x)
+📫 **Email:** [zaitsevk22@gmail.com](mailto:zaitsevk22@gmail.com) · **LinkedIn:** [kirill-zaitsev-ai](https://www.linkedin.com/in/kirill-zaitsev-ai/) · **Website:** [v0val0x.github.io/DroidPath](https://v0val0x.github.io/DroidPath/) · **GitHub:** [@V0val0x](https://github.com/V0val0x)
