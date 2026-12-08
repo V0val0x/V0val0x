@@ -30,6 +30,7 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 [![CI](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
 [![Glama](https://glama.ai/mcp/servers/V0val0x/DroidPath/badges/score.svg)](https://glama.ai/mcp/servers/V0val0x/DroidPath)
+[![Stars](./assets/badges/stars-droidpath.svg)](https://github.com/V0val0x/DroidPath/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
 **Stack:** `Rust` · `Tokio` · `Kotlin` · `JNI` · `UiAutomation` · `Python SDK` · `MCP` · `WebSocket Relay` · `Tauri v2`
@@ -47,6 +48,7 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 [![Release](./assets/badges/release-andonmac.svg)](https://github.com/V0val0x/AndOnMac/releases)
 [![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
+[![Stars](./assets/badges/stars-andonmac.svg)](https://github.com/V0val0x/AndOnMac/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
 
 **Stack:** `SwiftUI` · `Metal` · `VideoToolbox` · `HEVC / H.264` · `Apple Vision` · `SQLite FTS5` · `MCP` · `Homebrew`
