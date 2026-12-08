@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183" height="20" role="img" aria-label="Email: zaitsevk22@gmail.com">
+  <title>Email: zaitsevk22@gmail.com</title>
+  <clipPath id="r"><rect width="183" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="46" height="20" fill="#0B0D0F"/>
+    <rect x="46" width="137" height="20" fill="#1D2430"/>
+    <rect width="183" height="20" fill="url(#s)" opacity="0.06"/>
+  </g>
+  <defs>
+    <linearGradient id="s" x2="0" y2="100%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".7"/>
+      <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600">
+    <text x="23.0" y="14" fill="#9AA6B2">Email</text>
+    <text x="114.5" y="14" fill="#F2F5F7">zaitsevk22@gmail.com</text>
+  </g>
+</svg>

@@ -8,11 +8,11 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/DroidPath_Website-v0val0x.github.io-B6F36A?style=flat-square&labelColor=0B0D0F)](https://v0val0x.github.io/DroidPath/)
-[![PyPI](https://img.shields.io/pypi/v/droidpath?style=flat-square&label=PyPI%20droidpath&color=56D9E8&labelColor=0B0D0F)](https://pypi.org/project/droidpath/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kirill--zaitsev--ai-0A66C2?style=flat-square&logo=linkedin&labelColor=0B0D0F)](https://www.linkedin.com/in/kirill-zaitsev-ai/)
-[![Email](https://img.shields.io/badge/Email-zaitsevk22%40gmail.com-12161A?style=flat-square&labelColor=0B0D0F)](mailto:zaitsevk22@gmail.com)
-[![Location](https://img.shields.io/badge/Linz%2C_Austria-JKU_MSc_AI-12161A?style=flat-square&labelColor=0B0D0F)](https://www.jku.at/en/)
+[![Website](./assets/badges/website.svg)](https://v0val0x.github.io/DroidPath/)
+[![PyPI](./assets/badges/pypi.svg)](https://pypi.org/project/droidpath/)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/kirill-zaitsev-ai/)
+[![Email](./assets/badges/email.svg)](mailto:zaitsevk22@gmail.com)
+[![Location](./assets/badges/location.svg)](https://www.jku.at/en/)
 
 **AI Engineer** · Rust · Kotlin · Swift · Python · MCP · Android & macOS Runtime Systems  
 Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform** roles.
@@ -25,13 +25,12 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 ### [DroidPath](https://github.com/V0val0x/DroidPath) — Sub-Millisecond Android Execution Layer for AI Agents
 
-[![Release](https://img.shields.io/github/v/release/V0val0x/DroidPath?style=flat-square&color=brightgreen)](https://github.com/V0val0x/DroidPath/releases)
-[![PyPI](https://img.shields.io/pypi/v/droidpath?style=flat-square&color=brightgreen&label=PyPI)](https://pypi.org/project/droidpath/)
-[![CI](https://img.shields.io/github/actions/workflow/status/V0val0x/DroidPath/ci.yml?style=flat-square&label=CI)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
-[![CodeQL](https://img.shields.io/github/actions/workflow/status/V0val0x/DroidPath/codeql.yml?style=flat-square&label=CodeQL)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
+[![Release](./assets/badges/release-droidpath.svg)](https://github.com/V0val0x/DroidPath/releases)
+[![PyPI](./assets/badges/pypi.svg)](https://pypi.org/project/droidpath/)
+[![CI](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
 [![Glama](https://glama.ai/mcp/servers/V0val0x/DroidPath/badges/score.svg)](https://glama.ai/mcp/servers/V0val0x/DroidPath)
-[![Stars](https://img.shields.io/github/stars/V0val0x/DroidPath?style=flat-square)](https://github.com/V0val0x/DroidPath/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
+[![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
 **Stack:** `Rust` · `Tokio` · `Kotlin` · `JNI` · `UiAutomation` · `Python SDK` · `MCP` · `WebSocket Relay` · `Tauri v2`
 
@@ -46,10 +45,9 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 ### [AndOnMac](https://github.com/V0val0x/AndOnMac) — Native macOS 120 Hz Agent Console & Android Mirroring
 
-[![Release](https://img.shields.io/github/v/release/V0val0x/AndOnMac?style=flat-square&color=brightgreen)](https://github.com/V0val0x/AndOnMac/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/V0val0x/AndOnMac/ci.yml?style=flat-square&label=CI)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
-[![Stars](https://img.shields.io/github/stars/V0val0x/AndOnMac?style=flat-square)](https://github.com/V0val0x/AndOnMac/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
+[![Release](./assets/badges/release-andonmac.svg)](https://github.com/V0val0x/AndOnMac/releases)
+[![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
+[![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
 
 **Stack:** `SwiftUI` · `Metal` · `VideoToolbox` · `HEVC / H.264` · `Apple Vision` · `SQLite FTS5` · `MCP` · `Homebrew`
 

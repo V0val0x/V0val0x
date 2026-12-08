@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="20" role="img" aria-label="DroidPath Website: v0val0x.github.io">
+  <title>DroidPath Website: v0val0x.github.io</title>
+  <clipPath id="r"><rect width="226" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="117" height="20" fill="#0B0D0F"/>
+    <rect x="117" width="109" height="20" fill="#B6F36A"/>
+    <rect width="226" height="20" fill="url(#s)" opacity="0.06"/>
+  </g>
+  <defs>
+    <linearGradient id="s" x2="0" y2="100%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".7"/>
+      <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600">
+    <text x="58.5" y="14" fill="#E6EDF3">DroidPath Website</text>
+    <text x="171.5" y="14" fill="#101408">v0val0x.github.io</text>
+  </g>
+</svg>
