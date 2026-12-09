@@ -27,15 +27,15 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 [![Release](./assets/badges/release-droidpath.svg)](https://github.com/V0val0x/DroidPath/releases)
 [![PyPI](./assets/badges/pypi.svg)](https://pypi.org/project/droidpath/)
-[![CI](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml/badge.svg)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
+[![CI](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
 [![Glama](https://glama.ai/mcp/servers/V0val0x/DroidPath/badges/score.svg)](https://glama.ai/mcp/servers/V0val0x/DroidPath)
 [![Stars](./assets/badges/stars-droidpath.svg)](https://github.com/V0val0x/DroidPath/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
 **Stack:** `Rust` · `Tokio` · `Kotlin` · `JNI` · `UiAutomation` · `Python SDK` · `MCP` · `WebSocket Relay` · `Tauri v2`
 
-- **Full-stack v2.5.0 execution layer:** pairs a headless Kotlin `UiAutomation` Shadow DOM daemon (`android-daemon.jar`), a native Rust core (`AStarPathfinder`, `SpatialGraphEngine`), a **Standalone Android Companion APK** (`127.0.0.1:27289` `AccessibilityService` + **on-device Rust A\* over JNI** in `crates/droidpath-android`), **9 MCP tools**, an official **Python SDK** (`pip install droidpath` with parameterized macros, SQLite `AgentMemory`, and CDP `BrowserSession`), an **Anthropic Computer-Use Adapter**, and a **self-hostable WebSocket Cloud Relay** (`droidpath-relay`) for devices behind NAT.
+- **Full-stack v2.5.2 execution layer:** pairs a headless Kotlin `UiAutomation` Shadow DOM daemon (`android-daemon.jar`), a native Rust core (`AStarPathfinder`, `SpatialGraphEngine`), a **Standalone Android Companion APK** (`127.0.0.1:27289` `AccessibilityService` + **on-device Rust A\* over JNI** in `crates/droidpath-android`), **9 MCP tools**, an official **Python SDK** (`pip install droidpath` with parameterized macros, SQLite `AgentMemory`, and CDP `BrowserSession`), an **Anthropic Computer-Use Adapter**, and a **self-hostable WebSocket Cloud Relay** (`droidpath-relay`) for devices behind NAT.
 - **Measured hardware performance (Google Pixel 10a, Android Settings, 54 nodes):** **`0.32 ms`** steady-state UI tree reads vs **`2,423.9 ms`** for `adb uiautomator dump` (**7,575× faster**), executing multi-screen flows in **1 LLM call instead of 4–10** (`$0.12 vs $23.02` per 1,000 tasks in the documented replay model).
 - **Reproducible 5-task Computer-Use benchmark (`compare_computer_use.py`):** **`28,254 → 11,037`** tokens (**`2.56×` fewer**), **`$0.10204 → $0.03911`** cost (**`2.61×` lower**), and **`0.045 ms`** added loopback relay latency at **`5/5 vs 5/5`** parity.
 - **Safety by construction:** on-device password masking (`***`), Luhn-validated `<CARD>` & `<OTP>` scrubbing, `FLAG_SECURE` / biometric pause, mandatory `requires_confirmation` gates, strict loopback listeners (`127.0.0.1`), RFC 6454 origin checks, and fail-closed SHA-256 verified installers.
@@ -47,7 +47,7 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 ### [AndOnMac](https://github.com/V0val0x/AndOnMac) — Native macOS 120 Hz Agent Console & Android Mirroring
 
 [![Release](./assets/badges/release-andonmac.svg)](https://github.com/V0val0x/AndOnMac/releases)
-[![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
+[![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
 [![Stars](./assets/badges/stars-andonmac.svg)](https://github.com/V0val0x/AndOnMac/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
 
