@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=252">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=252">
-  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=252" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=260">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=260">
+  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=260" width="100%">
 </picture>
 
 <br/>
@@ -21,43 +21,35 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 ---
 
-## Flagship Systems
+## What I build
 
-### [DroidPath](https://github.com/V0val0x/DroidPath) — Sub-Millisecond Android Execution Layer for AI Agents
+### [DroidPath](https://github.com/V0val0x/DroidPath): an Android phone for your AI agent
 
 [![Release](./assets/badges/release-droidpath.svg)](https://github.com/V0val0x/DroidPath/releases)
 [![PyPI](./assets/badges/pypi.svg)](https://pypi.org/project/droidpath/)
 [![CI](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/V0val0x/DroidPath/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/V0val0x/DroidPath/actions/workflows/codeql.yml)
-[![Glama](https://glama.ai/mcp/servers/V0val0x/DroidPath/badges/score.svg)](https://glama.ai/mcp/servers/V0val0x/DroidPath)
 [![Stars](./assets/badges/stars-droidpath.svg)](https://github.com/V0val0x/DroidPath/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
-**Stack:** `Rust` · `Tokio` · `Kotlin` · `JNI` · `UiAutomation` · `Python SDK` · `MCP` · `WebSocket Relay` · `Tauri v2`
+<a href="https://github.com/V0val0x/DroidPath"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-maps.gif" alt="DroidPath opens Google Maps, filters coffee places by rating and starts a walking route" width="720"></a>
 
-- **Full-stack v2.5.2 execution layer:** pairs a headless Kotlin `UiAutomation` Shadow DOM daemon (`android-daemon.jar`), a native Rust core (`AStarPathfinder`, `SpatialGraphEngine`), a **Standalone Android Companion APK** (`127.0.0.1:27289` `AccessibilityService` + **on-device Rust A\* over JNI** in `crates/droidpath-android`), **9 MCP tools**, an official **Python SDK** (`pip install droidpath` with parameterized macros, SQLite `AgentMemory`, and CDP `BrowserSession`), an **Anthropic Computer-Use Adapter**, and a **self-hostable WebSocket Cloud Relay** (`droidpath-relay`) for devices behind NAT.
-- **Measured hardware performance (Google Pixel 10a, Android Settings, 54 nodes):** **`0.32 ms`** steady-state UI tree reads vs **`2,423.9 ms`** for `adb uiautomator dump` (**7,575× faster**), executing multi-screen flows in **1 LLM call instead of 4–10** (`$0.12 vs $23.02` per 1,000 tasks in the documented replay model).
-- **Reproducible 5-task Computer-Use benchmark (`compare_computer_use.py`):** **`28,254 → 11,037`** tokens (**`2.56×` fewer**), **`$0.10204 → $0.03911`** cost (**`2.61×` lower**), and **`0.045 ms`** added loopback relay latency at **`5/5 vs 5/5`** parity.
-- **Safety by construction:** on-device password masking (`***`), Luhn-validated `<CARD>` & `<OTP>` scrubbing, `FLAG_SECURE` / biometric pause, mandatory `requires_confirmation` gates, strict loopback listeners (`127.0.0.1`), RFC 6454 origin checks, and fail-closed SHA-256 verified installers.
+An MCP server that lets an agent read an Android screen as a list of named buttons, tap them by name and remember routes between screens. It stops before payments, sends and deletes, and on screens Android marks as secure. No root.
 
-[Website](https://v0val0x.github.io/DroidPath/) · [60s Launch Video](https://github.com/V0val0x/DroidPath/releases/download/v2.5.0/droidpath_stage1_master_60s.mp4) · [PyPI](https://pypi.org/project/droidpath/) · [Benchmarks](https://github.com/V0val0x/DroidPath/blob/main/docs/benchmarks.md) · [Cloud Relay](https://github.com/V0val0x/DroidPath/blob/main/docs/relay.md) · [Security](https://github.com/V0val0x/DroidPath/blob/main/SECURITY.md)
+- **Rust core and Kotlin daemon.** The daemon runs on the phone through `app_process` and streams accessibility changes over loopback; the Rust side keeps a persistent A* graph of screens.
+- **15 MCP tools, a Python SDK on PyPI, a Companion app** that runs everything on the phone, and a self-hosted relay for phones behind NAT.
+- **Measured, with logs.** A screen read took 37.68 ms on a Pixel 10a against 704.4 ms for an adb screenshot ([log](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/logs/agentic_live_2026-12-08.json)). The first AndroidWorld pilot scored 0 of 20, and that is [published too](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/androidworld/RESULTS_2026-12-08.md).
+
+[Website](https://v0val0x.github.io/DroidPath/) · [60-second video](https://github.com/V0val0x/DroidPath/releases/download/v2.6.0/droidpath_v2.6_60s_web.mp4) · [How it compares](https://github.com/V0val0x/DroidPath/blob/main/docs/comparison.md)
 
 ---
 
-### [AndOnMac](https://github.com/V0val0x/AndOnMac) — Native macOS 120 Hz Agent Console & Android Mirroring
+### [AndOnMac](https://github.com/V0val0x/AndOnMac): an Android phone on your Mac
 
 [![Release](./assets/badges/release-andonmac.svg)](https://github.com/V0val0x/AndOnMac/releases)
 [![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
 [![Stars](./assets/badges/stars-andonmac.svg)](https://github.com/V0val0x/AndOnMac/stargazers)
-[![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/AndOnMac/blob/main/LICENSE)
 
-**Stack:** `SwiftUI` · `Metal` · `VideoToolbox` · `HEVC / H.264` · `Apple Vision` · `SQLite FTS5` · `MCP` · `Homebrew`
-
-- Native macOS 14+ **120 Hz ProMotion** Android console with zero-copy hardware video decoding, Metal rendering, multi-touch gestures, clipboard/file sync, continuity features, and an adaptive streaming pipeline.
-- Built-in MCP tools and a three-state **Agentic HUD**, on-device Apple Silicon Vision **OCR + SQLite FTS5 Semantic Screen Recall**, and bit-exact `shadow_graph.json` interoperability with DroidPath.
-- Network resilience across USB, Wi-Fi QR pairing, Bonjour, Hotspot, and Bluetooth PAN with automatic USB-to-Wi-Fi handoff (`brew install --cask v0val0x/andonmac/andonmac`).
-
-[Feature Guide](https://github.com/V0val0x/AndOnMac/blob/main/docs/FEATURES.md) · [Install](https://github.com/V0val0x/AndOnMac#installation) · [Releases](https://github.com/V0val0x/AndOnMac/releases) · [Security](https://github.com/V0val0x/AndOnMac/blob/main/SECURITY.md)
+A native SwiftUI app that mirrors and controls an Android phone at up to 120 Hz with hardware video decoding and Metal. It searches past screens with on-device Vision OCR, has its own MCP tools and shares the route graph format with DroidPath. Install with `brew install --cask v0val0x/andonmac/andonmac`.
 
 ---
 
