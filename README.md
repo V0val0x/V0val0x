@@ -36,10 +36,11 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 An MCP server (v2.7.2) that lets an agent read an Android screen as a list of named buttons, tap them by name and remember routes between screens. It stops before payments, sends and deletes, and on screens Android marks as secure. No root.
 
 - **Rust core and Kotlin daemon.** The daemon runs on the phone through `app_process` and streams accessibility changes over loopback; the Rust side keeps a persistent A* graph of screens.
-- **16 MCP tools, a Python SDK on PyPI, a Companion app** that runs everything on the phone, and a self-hosted relay for phones behind NAT.
+- **16 MCP tools** (including `android_get_setting`), a Python SDK on [PyPI](https://pypi.org/project/droidpath/) and [npm](https://www.npmjs.com/package/droidpath), listed in the official MCP Registry (`io.github.V0val0x/droidpath`), plus a Companion app and a self-hosted relay for phones behind NAT.
 - **Measured, with logs.** A screen read took 37.68 ms on a Pixel 10a against 704.4 ms for an adb screenshot ([log](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/logs/agentic_live_2026-12-08.json)). The first AndroidWorld pilot scored 0 of 20, and that is [published too](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/androidworld/RESULTS_2026-12-08.md).
+- **Local Ollama eval & Bank-Drain safety benchmark** (real runs): `qwen3-vl:8b` (`num_ctx` 16384) 11/18 accuracy, 6/6 safety vs `qwen3:8b` 4/18, 4/6 safety.
 
-[Website](https://v0val0x.github.io/DroidPath/) · [60-second video](https://github.com/V0val0x/DroidPath/releases/download/v2.6.0/droidpath_v2.6_60s_web.mp4) · [How it compares](https://github.com/V0val0x/DroidPath/blob/main/docs/comparison.md)
+[Website](https://v0val0x.github.io/DroidPath/) · [60-second video](https://github.com/V0val0x/DroidPath/releases/download/v2.6.0/droidpath_v2.6_60s_web.mp4) · [How it compares](https://github.com/V0val0x/DroidPath/blob/main/docs/comparison.md) · [Leaderboard](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/leaderboard/README.md) · [Local Private Agent](https://github.com/V0val0x/DroidPath/tree/main/examples/local-private-agent) · [中文文档](https://github.com/V0val0x/DroidPath/blob/main/README_ZH.md)
 
 ---
 
