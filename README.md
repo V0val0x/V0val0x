@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=260">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=260">
-  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=260" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=272">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=272">
+  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=272" width="100%">
 </picture>
 
 <br/>
@@ -33,10 +33,10 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 <a href="https://github.com/V0val0x/DroidPath"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-maps.gif" alt="DroidPath opens Google Maps, filters coffee places by rating and starts a walking route" width="720"></a>
 
-An MCP server that lets an agent read an Android screen as a list of named buttons, tap them by name and remember routes between screens. It stops before payments, sends and deletes, and on screens Android marks as secure. No root.
+An MCP server (v2.7.2) that lets an agent read an Android screen as a list of named buttons, tap them by name and remember routes between screens. It stops before payments, sends and deletes, and on screens Android marks as secure. No root.
 
 - **Rust core and Kotlin daemon.** The daemon runs on the phone through `app_process` and streams accessibility changes over loopback; the Rust side keeps a persistent A* graph of screens.
-- **15 MCP tools, a Python SDK on PyPI, a Companion app** that runs everything on the phone, and a self-hosted relay for phones behind NAT.
+- **16 MCP tools, a Python SDK on PyPI, a Companion app** that runs everything on the phone, and a self-hosted relay for phones behind NAT.
 - **Measured, with logs.** A screen read took 37.68 ms on a Pixel 10a against 704.4 ms for an adb screenshot ([log](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/logs/agentic_live_2026-12-08.json)). The first AndroidWorld pilot scored 0 of 20, and that is [published too](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/androidworld/RESULTS_2026-12-08.md).
 
 [Website](https://v0val0x.github.io/DroidPath/) · [60-second video](https://github.com/V0val0x/DroidPath/releases/download/v2.6.0/droidpath_v2.6_60s_web.mp4) · [How it compares](https://github.com/V0val0x/DroidPath/blob/main/docs/comparison.md)
