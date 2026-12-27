@@ -83,8 +83,10 @@ A native SwiftUI app that mirrors and controls an Android phone at up to 120 Hz 
 
 ## Experience & Education
 
-- **JKU Racing Team (Formula Student)** — *Vehicle Software Department*  
-  Built team-wide AI-agent tooling that auto-provisions MCP servers, skills, and repository configurations per branch under codeowner-governed defaults.
+- **JKU Racing Team (Formula Student)** — *Vehicle Software Department*
+  - Designed and rolled out an organization-wide GenAI plugin marketplace (`vs-genai-marketplace`) across **21 repositories (16 merged)**, distributing shared skills, subagents, CI checks, and MCP servers for Claude Code, Gemini Antigravity, and OpenAI Codex via zero-dependency Python 3.9+ tooling.
+  - Built an offline workspace MCP server (`vs-workspace`) and hardened stdio reload supervisor (`McpReloadProxy`) for `fwcli mcp serve` with process-group isolation, orphan-free signal shutdown, synchronous active-job PID/PGID tracking (closing a 0.3 s probe/serial-lock race window), and opt-in reload safety.
+  - Stabilized `fwcli` CLI/TUI, streaming MCP log reads, macOS Python 3.13+ setup, and simulator validation tests; coordinated org-level GitHub rulesets and `@jkuracing/vs-leads` `CODEOWNERS` across **28 repositories**, and reviewed hardware/bench debugging skill scripts.
 - **MSc Artificial Intelligence** — [Johannes Kepler University Linz (JKU)](https://www.jku.at/en/), Linz, Austria
 
 ---
