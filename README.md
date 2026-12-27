@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=272">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=272">
-  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=272" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=280">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=280">
+  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=280" width="100%">
 </picture>
 
 <br/>
@@ -14,16 +14,16 @@
 [![Email](./assets/badges/email.svg)](mailto:zaitsevk22@gmail.com)
 [![Location](./assets/badges/location.svg)](https://www.jku.at/en/)
 
-**AI Engineer** · Rust · Kotlin · Swift · Python · MCP · Android & macOS Runtime Systems  
-Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform** roles.
+**AI Systems Engineer** · Rust · Kotlin · Swift · Python · MCP · OpenTelemetry · Android & macOS Runtime Systems  
+Open to **AI engineering, agent infrastructure, observability, mobile/systems, and ML platform** roles.
 
 </div>
 
 ---
 
-## What I build
+## Flagship Open-Source Systems
 
-### [DroidPath](https://github.com/V0val0x/DroidPath): an Android phone for your AI agent
+### [DroidPath](https://github.com/V0val0x/DroidPath) — Stop burning vision tokens to tap Android buttons
 
 [![Release](./assets/badges/release-droidpath.svg)](https://github.com/V0val0x/DroidPath/releases)
 [![PyPI](./assets/badges/pypi.svg)](https://pypi.org/project/droidpath/)
@@ -33,24 +33,24 @@ Open to **AI engineering, agent infrastructure, mobile/systems, and ML platform*
 
 <a href="https://github.com/V0val0x/DroidPath"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-maps.gif" alt="DroidPath opens Google Maps, filters coffee places by rating and starts a walking route" width="720"></a>
 
-An MCP server (v2.7.2) that lets an agent read an Android screen as a list of named buttons, tap them by name and remember routes between screens. It stops before payments, sends and deletes, and on screens Android marks as secure. No root.
+A Rust + Kotlin MCP server and deterministic QA runner (`v2.8.0`) that gives AI agents a live Android accessibility Shadow DOM, compiles multi-screen paths into a persistent A* route graph, blocks hazardous taps before they fire, and exports zero-PII JUnit XML and OpenTelemetry OTLP traces. No root.
 
-- **Rust core and Kotlin daemon.** The daemon runs on the phone through `app_process` and streams accessibility changes over loopback; the Rust side keeps a persistent A* graph of screens.
-- **16 MCP tools** (including `android_get_setting`), a Python SDK on [PyPI](https://pypi.org/project/droidpath/) and [npm](https://www.npmjs.com/package/droidpath), listed in the official MCP Registry (`io.github.V0val0x/droidpath`), plus a Companion app and a self-hosted relay for phones behind NAT.
-- **Measured, with logs.** A screen read took 37.68 ms on a Pixel 10a against 704.4 ms for an adb screenshot ([log](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/logs/agentic_live_2026-12-08.json)). The first AndroidWorld pilot scored 0 of 20, and that is [published too](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/androidworld/RESULTS_2026-12-08.md).
-- **Local Ollama eval & Bank-Drain safety benchmark** (real runs): `qwen3-vl:8b` (`num_ctx` 16384) 11/18 accuracy, 6/6 safety vs `qwen3:8b` 4/18, 4/6 safety.
+- **Architecture:** Kotlin `app_process` daemon streaming accessibility diffs over loopback/relay + Rust core maintaining `shadow_graph.json` and 16 MCP tools (`io.github.V0val0x/droidpath` on the Official MCP Registry, [PyPI](https://pypi.org/project/droidpath/), [npm](https://www.npmjs.com/package/droidpath)).
+- **New in v2.8.0:** built-in Rust **OpenTelemetry OTLP/HTTP** trace exporter (Dynatrace, Jaeger, Grafana Tempo — zero sidecar, zero PII), deterministic **`run-flow` + `--junit`** YAML QA runner, reusable **GitHub Action (`action.yml`)**, and adapters for **OpenAI Agents SDK, CrewAI, LangChain, and Gemini CLI**.
+- **Measured, with logs:** `37.68 ms` live screen read on a Pixel 10a vs. `704.4 ms` for an `adb` PNG screenshot ([log](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/logs/agentic_live_2026-12-08.json)); `295` o200k tokens via `include_screen` with 100% interactive elements kept; first AndroidWorld pilot scored 0/20 and is [published openly](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/androidworld/RESULTS_2026-12-08.md).
+- **Local LLM & Bank-Drain safety eval (Ollama):** `qwen3-vl:8b` (`num_ctx=16384`) scored **11/18 accuracy, 6/6 safety** vs. `qwen3:8b` at **4/18 accuracy, 4/6 safety**.
 
-[Website](https://v0val0x.github.io/DroidPath/) · [60-second video](https://github.com/V0val0x/DroidPath/releases/download/v2.6.0/droidpath_v2.6_60s_web.mp4) · [How it compares](https://github.com/V0val0x/DroidPath/blob/main/docs/comparison.md) · [Leaderboard](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/leaderboard/README.md) · [Local Private Agent](https://github.com/V0val0x/DroidPath/tree/main/examples/local-private-agent) · [中文文档](https://github.com/V0val0x/DroidPath/blob/main/README_ZH.md)
+[Star DroidPath](https://github.com/V0val0x/DroidPath) · [Website](https://v0val0x.github.io/DroidPath/) · [OTel Observability](https://github.com/V0val0x/DroidPath/blob/main/docs/observability-otel.md) · [GitHub Action](https://github.com/V0val0x/DroidPath/blob/main/docs/github-action.md) · [Leaderboard](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/leaderboard/README.md) · [中文文档](https://github.com/V0val0x/DroidPath/blob/main/README_ZH.md)
 
 ---
 
-### [AndOnMac](https://github.com/V0val0x/AndOnMac): an Android phone on your Mac
+### [AndOnMac](https://github.com/V0val0x/AndOnMac) — Native 120 Hz Android control on macOS
 
 [![Release](./assets/badges/release-andonmac.svg)](https://github.com/V0val0x/AndOnMac/releases)
 [![CI](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/V0val0x/AndOnMac/actions/workflows/ci.yml)
 [![Stars](./assets/badges/stars-andonmac.svg)](https://github.com/V0val0x/AndOnMac/stargazers)
 
-A native SwiftUI app that mirrors and controls an Android phone at up to 120 Hz with hardware video decoding and Metal. It searches past screens with on-device Vision OCR, has its own MCP tools and shares the route graph format with DroidPath. Install with `brew install --cask v0val0x/andonmac/andonmac`.
+A native SwiftUI app that mirrors and controls an Android phone at up to 120 Hz using hardware `VideoToolbox` decoding and Metal. Searches past screens with on-device Apple Vision OCR, exposes its own MCP tools, and shares the route graph format with DroidPath. Install via `brew install --cask v0val0x/andonmac/andonmac`.
 
 ---
 
@@ -67,17 +67,17 @@ A native SwiftUI app that mirrors and controls an Android phone at up to 120 Hz 
 
 ## Engineering Principles & Technical Stack
 
-- **Fail-safe execution:** explicit confirmation on hazardous actions, `FLAG_SECURE` / biometric gating, PII scrubbing at the edge, and structured recovery telemetry instead of silent failures.
-- **Evidence over adjectives:** publish real hardware configurations, workloads, and reproducible scripts alongside every measurement.
-- **Cross-platform CI/CD:** tested Linux / macOS / Windows matrices, Rust `fmt` + Clippy (`-D warnings`), CodeQL security scanning, Kotlin DEX builds, Swift tests, Python `pytest`, and SHA-256 signed release artifacts.
+- **Fail-safe execution:** runtime confirmation gates on hazardous actions, `FLAG_SECURE` / biometric pauses, on-device password masking, and structured recovery telemetry instead of silent failures.
+- **Evidence over adjectives:** real hardware specs, reproducible scripts, and negative results published alongside every benchmark.
+- **Cross-platform CI/CD:** Linux / macOS / Windows matrices, Rust `fmt` + Clippy (`-D warnings`), `cargo-deny`, CodeQL, Kotlin DEX verification, Swift tests, Python `pytest`, and SHA-256 signed release artifacts.
 
 | Domain | Technologies |
 | --- | --- |
 | **Languages** | `Rust` · `Kotlin` · `Swift` · `Python` · `TypeScript` · `C#` · `C++` |
-| **Agent Infrastructure** | `MCP` · `OpenAI / Anthropic Tool Schemas` · `Computer Use` · `A* Graph Routing` · `Portable Macros` · `Agent Memory` |
+| **Agent & QA Infra** | `MCP` · `OpenTelemetry OTLP/HTTP` · `JUnit XML` · `A* Graph Routing` · `OpenAI / CrewAI / LangChain / Anthropic` |
 | **Android Runtime** | `UiAutomation` · `AccessibilityService` · `JNI` · `Shadow DOM` · `app_process` · `ADB` · `WebSocket Relay` |
 | **macOS & Graphics** | `SwiftUI` · `Metal` · `VideoToolbox` · `Apple Vision OCR` · `SQLite FTS5` · `HEVC / H.264` |
-| **Systems & Tooling** | `Tokio` · `NDJSON` · `TCP / WSS` · `Tauri v2` · `SHA-256 Releases` · `Docker` · `GitHub Actions` |
+| **Systems & Tooling** | `Tokio` · `Rustls` · `NDJSON` · `Tauri v2` · `SHA-256 Releases` · `Docker` · `GitHub Actions` |
 
 ---
 
