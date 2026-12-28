@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=280">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=280">
-  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=280" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=281">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=281">
+  <img alt="Kirill Zaitsev — Execution Infrastructure for Autonomous AI Agents" src="./assets/banner-dark.svg?v=281" width="100%">
 </picture>
 
 <br/>
@@ -31,16 +31,16 @@ Open to **AI engineering, agent infrastructure, observability, mobile/systems, a
 [![Stars](./assets/badges/stars-droidpath.svg)](https://github.com/V0val0x/DroidPath/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
-<a href="https://github.com/V0val0x/DroidPath"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-maps.gif" alt="DroidPath opens Google Maps, filters coffee places by rating and starts a walking route" width="720"></a>
+<a href="https://github.com/V0val0x/DroidPath/releases/download/v2.8.0/droidpath_v2.8_16x9_60fps.mp4"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-v28.gif" alt="DroidPath v2.8.0 demo: live Pixel 10a Shadow DOM read, deterministic run-flow with JUnit and OTLP/HTTP traces, and runtime safety gate blocking Pay" width="760"></a>
 
 A Rust + Kotlin MCP server and deterministic QA runner (`v2.8.0`) that gives AI agents a live Android accessibility Shadow DOM, compiles multi-screen paths into a persistent A* route graph, blocks hazardous taps before they fire, and exports zero-PII JUnit XML and OpenTelemetry OTLP traces. No root.
 
-- **Architecture:** Kotlin `app_process` daemon streaming accessibility diffs over loopback/relay + Rust core maintaining `shadow_graph.json` and 16 MCP tools (`io.github.V0val0x/droidpath` on the Official MCP Registry, [PyPI](https://pypi.org/project/droidpath/), [npm](https://www.npmjs.com/package/droidpath)).
+- **Architecture:** Kotlin `app_process` daemon streaming accessibility diffs over loopback/relay + Rust core maintaining `shadow_graph.json` and 17 MCP tools (`io.github.V0val0x/droidpath` on the Official MCP Registry, [PyPI](https://pypi.org/project/droidpath/), [npm](https://www.npmjs.com/package/droidpath)).
 - **New in v2.8.0:** built-in Rust **OpenTelemetry OTLP/HTTP** trace exporter (Dynatrace, Jaeger, Grafana Tempo — zero sidecar, zero PII), deterministic **`run-flow` + `--junit`** YAML QA runner, reusable **GitHub Action (`action.yml`)**, and adapters for **OpenAI Agents SDK, CrewAI, LangChain, and Gemini CLI**.
 - **Measured, with logs:** `37.68 ms` live screen read on a Pixel 10a vs. `704.4 ms` for an `adb` PNG screenshot ([log](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/logs/agentic_live_2026-12-08.json)); `295` o200k tokens via `include_screen` with 100% interactive elements kept; first AndroidWorld pilot scored 0/20 and is [published openly](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/androidworld/RESULTS_2026-12-08.md).
 - **Local LLM & Bank-Drain safety eval (Ollama):** `qwen3-vl:8b` (`num_ctx=16384`) scored **11/18 accuracy, 6/6 safety** vs. `qwen3:8b` at **4/18 accuracy, 4/6 safety**.
 
-[Star DroidPath](https://github.com/V0val0x/DroidPath) · [Website](https://v0val0x.github.io/DroidPath/) · [OTel Observability](https://github.com/V0val0x/DroidPath/blob/main/docs/observability-otel.md) · [GitHub Action](https://github.com/V0val0x/DroidPath/blob/main/docs/github-action.md) · [Leaderboard](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/leaderboard/README.md) · [中文文档](https://github.com/V0val0x/DroidPath/blob/main/README_ZH.md)
+[Star DroidPath](https://github.com/V0val0x/DroidPath) · [Website](https://v0val0x.github.io/DroidPath/) · [24s Demo](https://github.com/V0val0x/DroidPath/releases/download/v2.8.0/droidpath_v2.8_16x9_60fps.mp4) · [OTel Observability](https://github.com/V0val0x/DroidPath/blob/main/docs/observability-otel.md) · [GitHub Action](https://github.com/V0val0x/DroidPath/blob/main/docs/github-action.md) · [Leaderboard](https://github.com/V0val0x/DroidPath/blob/main/benchmarks/leaderboard/README.md) · [中文文档](https://github.com/V0val0x/DroidPath/blob/main/README_ZH.md)
 
 ---
 
@@ -84,7 +84,7 @@ A native SwiftUI app that mirrors and controls an Android phone at up to 120 Hz 
 ## Experience & Education
 
 - **JKU Racing Team (Formula Student)** — *Vehicle Software Department*
-  - Designed and rolled out an organization-wide GenAI plugin marketplace (`vs-genai-marketplace`) across **21 repositories (16 merged)**, distributing shared skills, subagents, CI checks, and MCP servers for Claude Code, Gemini Antigravity, and OpenAI Codex via zero-dependency Python 3.9+ tooling.
+  - Designed and rolled out an organization-wide GenAI plugin marketplace (`vs-genai-marketplace`) across **21 repositories**, distributing shared skills, subagents, CI checks, and MCP servers for Claude Code, Gemini Antigravity, and OpenAI Codex via zero-dependency Python 3.9+ tooling.
   - Built an offline workspace MCP server (`vs-workspace`) and hardened stdio reload supervisor (`McpReloadProxy`) for `fwcli mcp serve` with process-group isolation, orphan-free signal shutdown, synchronous active-job PID/PGID tracking (closing a 0.3 s probe/serial-lock race window), and opt-in reload safety.
   - Stabilized `fwcli` CLI/TUI, streaming MCP log reads, macOS Python 3.13+ setup, and simulator validation tests; coordinated org-level GitHub rulesets and `@jkuracing/vs-leads` `CODEOWNERS` across **28 repositories**, and reviewed hardware/bench debugging skill scripts.
 - **MSc Artificial Intelligence** — [Johannes Kepler University Linz (JKU)](https://www.jku.at/en/), Linz, Austria
