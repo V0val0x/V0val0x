@@ -31,7 +31,7 @@ Open to **AI engineering, agent infrastructure, observability, mobile/systems, a
 [![Stars](./assets/badges/stars-droidpath.svg)](https://github.com/V0val0x/DroidPath/stargazers)
 [![License: MIT](./assets/badges/license-mit.svg)](https://github.com/V0val0x/DroidPath/blob/main/LICENSE)
 
-<a href="https://github.com/V0val0x/DroidPath/releases/download/v2.8.0/droidpath_v2.8_16x9_60fps.mp4"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-v28.gif" alt="DroidPath v2.8.0 demo: live Pixel 10a Shadow DOM read, deterministic run-flow with JUnit and OTLP/HTTP traces, and runtime safety gate blocking Pay" width="760"></a>
+<a href="https://github.com/V0val0x/DroidPath/releases/download/v2.8.0/droidpath_v2.8_16x9_60fps.mp4"><img src="https://raw.githubusercontent.com/V0val0x/DroidPath/main/assets/demo-v28.gif?v=282" alt="DroidPath v2.8.0 demo on Pixel 10a: deep-scrolling 24 invoices to #4082, batching 3 form inputs, blocking a prompt-injected $4,900 transfer with requires_confirmation, halting on FLAG_SECURE, and exporting OTLP/HTTP traces" width="760"></a>
 
 A Rust + Kotlin MCP server and deterministic QA runner (`v2.8.0`) that gives AI agents a live Android accessibility Shadow DOM, compiles multi-screen paths into a persistent A* route graph, blocks hazardous taps before they fire, and exports zero-PII JUnit XML and OpenTelemetry OTLP traces. No root.
 
