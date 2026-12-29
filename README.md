@@ -44,6 +44,27 @@ A Rust + Kotlin MCP server and deterministic QA runner (`v2.8.0`) that gives AI 
 
 ---
 
+### [AgentWire](https://github.com/V0val0x/AgentWire) — Stop leaking `.env` secrets and burning 11k MCP schema tokens
+
+[![Release](https://img.shields.io/github/v/release/V0val0x/AgentWire?label=release&labelColor=1F242D&color=2EA043)](https://github.com/V0val0x/AgentWire/releases)
+[![CI](https://github.com/V0val0x/AgentWire/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/V0val0x/AgentWire/actions/workflows/ci.yml)
+[![Stars](https://img.shields.io/github/stars/V0val0x/AgentWire?style=flat&labelColor=1F242D&color=E3B341)](https://github.com/V0val0x/AgentWire/stargazers)
+[![unsafe_code: forbid](https://img.shields.io/badge/unsafe__code-forbid-brightgreen?labelColor=1F242D)](https://github.com/V0val0x/AgentWire/blob/main/Cargo.toml)
+[![License: Apache-2.0 OR MIT](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue?labelColor=1F242D)](https://github.com/V0val0x/AgentWire/blob/main/LICENSE-MIT)
+
+<img src="https://raw.githubusercontent.com/V0val0x/AgentWire/main/assets/demo.svg" alt="AgentWire rogue-agent offline demo and Lazy MCP Tool Hydration benchmark: scrubbing .env secrets, blocking rm -rf, halting a 3x identical loop, and cutting 120 MCP tool schemas by 94.1%" width="760">
+
+A single-binary (~12 MB), `#![forbid(unsafe_code)]` Rust firewall, **Lazy MCP Tool Hydration** proxy, live `ratatui` flight recorder, and zero-PII OpenTelemetry (`gen_ai.*`) exporter for CLI/IDE coding agents (`agentwire wrap --budget 5.00 -- claude`). No SDK, no Docker, no Python or Node runtime.
+
+- **Architecture (9 Rust crates):** `axum` loopback reverse proxy (zero-buffer SSE) + MCP stdio JSON-RPC proxy with per-RPC timeouts, `nix::killpg` orphan-free process-group isolation, bundled SQLite WAL (`replay` + JUnit XML), live `ratatui` TUI, and native OTLP/HTTP export with a Dynatrace Grail dashboard template.
+- **Measured, with scripts:** **94.1% MCP schema token reduction** (`11,074` → `654` avg tokens across 10 servers / 120 tools) at **`0.036 ms`** avg release routing latency (`0.088 ms` max) and **100% Top-5 recall**; **39/39** offline workspace tests passing.
+- **Fail-closed guardrails:** pre-LLM `.env` + regex + Shannon entropy redaction (`[REDACTED:<TYPE>]`), destructive tool blocking (`-32001`), canonical SHA-256 loop breaker halting on 3x repeat (`-32002`), and hard USD budget caps (`HTTP 429`).
+- **Caveats published openly:** macOS/Linux primary (Windows Job Objects not yet wired); Dynatrace Grail DQL queries not yet run against a live tenant; interactive TUI verified via `TestBackend`.
+
+[Star AgentWire](https://github.com/V0val0x/AgentWire) · [Releases](https://github.com/V0val0x/AgentWire/releases) · [Architecture](https://github.com/V0val0x/AgentWire/blob/main/docs/ARCHITECTURE.md) · [Dynatrace 60s Setup](https://github.com/V0val0x/AgentWire/blob/main/docs/DYNATRACE.md) · [Offline Demo](https://github.com/V0val0x/AgentWire/blob/main/examples/rogue-agent-demo/src/main.rs)
+
+---
+
 ### [AndOnMac](https://github.com/V0val0x/AndOnMac) — Native 120 Hz Android control on macOS
 
 [![Release](./assets/badges/release-andonmac.svg)](https://github.com/V0val0x/AndOnMac/releases)
